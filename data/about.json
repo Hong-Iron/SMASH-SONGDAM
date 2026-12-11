@@ -1,0 +1,34 @@
+{
+ "region": "경기 용인시 처인구 마평동",
+ "nameEn": "Yong-In Songdam College",
+ "added": "2026-12-11",
+ "rank": 236,
+ "total": 354,
+ "nearby": [
+  {
+   "code": "YSC",
+   "campus": "용인예술과학대학교",
+   "km": 0.0
+  },
+  {
+   "code": "MJU-YONGIN",
+   "campus": "명지대학교 자연캠퍼스",
+   "km": 2.9
+  },
+  {
+   "code": "YONGIN",
+   "campus": "용인대학교",
+   "km": 4.4
+  },
+  {
+   "code": "KANGNAM",
+   "campus": "강남대학교",
+   "km": 9.3
+  },
+  {
+   "code": "LUTHER",
+   "campus": "루터대학교",
+   "km": 10.2
+  }
+ ]
+}
